@@ -1,4 +1,4 @@
-/// <reference types="@r/// <reference types="@rainbow-me/rainbowkit" />
+/// <reference types="@rainbow-me/rainbowkit" />
 
 // Extend global FormData interface for proper TypeScript support
 declare global {
@@ -7,4 +7,3 @@ declare global {
     entries(): IterableIterator<[string, FormDataEntryValue]>;
   }
 }
-ainbow-me/rainbowkit" />
